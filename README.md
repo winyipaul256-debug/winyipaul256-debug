@@ -4,9 +4,10 @@ IT student at Apex University, working toward becoming an AI engineer.
 
 ## What I'm doing
 - 🎓 Studying for a bachelor's degree in IT
-- 💻 Learning programming, including C
+- 💻 Learning programming, including C, Python, Javascript, Java
 - 🤖 Exploring artificial intelligence
 - 💡 Planning a course-notes app for university students
 
 ## Goal
-To build useful software that helps students learn.
+To build useful software that helps students learn, and help the community
+learn more about artificial intelligence.
